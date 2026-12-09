@@ -1,0 +1,44 @@
+@options
+@packages
+-classpath
+'C:/Users/Pablo/.m2/repository/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar;C:/Users/Pablo/.m2/repository/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'17'
+-sourcepath
+'C:/Users/Pablo/Documents/ProgIII_Semana_13/demo/src/main/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Pablo/Documents/ProgIII_Semana_13/demo/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'demo 1.0-SNAPSHOT API'
+-notimestamp
+-use
+-version
+-windowtitle
+'demo 1.0-SNAPSHOT API'
+com.example.ejemplosmaven.ej1
+C:\Users\Pablo\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar = 1796813052872
+C:\Users\Pablo\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar = 1796813053561
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\src\main\java = 1796812831461
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\allclasses-index.html = 1796815409687
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\allpackages-index.html = 1796815409698
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\element-list = 1796815409529
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\help-doc.html = 1796815409795
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\index-all.html = 1796815409762
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\index.html = 1796815409784
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\member-search-index.js = 1796815409717
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\module-search-index.js = 1796815409703
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\overview-tree.html = 1796815409638
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\package-search-index.js = 1796815409708
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\search.html = 1796815409774
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\tag-search-index.js = 1796815409722
+C:\Users\Pablo\Documents\ProgIII_Semana_13\demo\target\site\apidocs\type-search-index.js = 1796815409713
